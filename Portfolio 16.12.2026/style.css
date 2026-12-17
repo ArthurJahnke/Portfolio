@@ -1,0 +1,49 @@
+body {
+    background-color: #b1b1b1;
+    color: #000000;
+    margin: 0;
+}
+ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+a:hover {
+  color: #7d7fee;
+}
+
+li {
+    transition: 0.3s;
+}
+
+li:hover {
+  display: inline-block;
+  transform: rotate(-4deg) translateY(-1px);
+}
+
+
+nav {
+    position: sticky;
+    top: 0;
+    background-color: #404040;
+    padding: 5px;
+}
+
+section {
+    min-height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(100);
+}
